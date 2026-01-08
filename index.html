@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+    Employee Management Dashboard
+</header>
+
+<!-- Main Layout -->
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <ul>
+            <li>Dashboard</li>
+            <li>Add Employee</li>
+            <li>View Employees</li>
+            <li>Logout</li>
+        </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="content">
+
+        <!-- Add Employee Card -->
+        <section class="card">
+            <h3>Add New Employee</h3>
+            <form>
+                <input type="text" placeholder="Employee Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="text" placeholder="Department" required>
+                <input type="text" placeholder="Role" required>
+                <button type="submit">Add Employee</button>
+            </form>
+        </section>
+
+        <!-- Employee List Card -->
+        <section class="card">
+            <h3>Employee Directory</h3>
+            <table>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Department</th>
+                    <th>Role</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Devi</td>
+                    <td>devi@mail.com</td>
+                    <td>IT</td>
+                    <td>Developer</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Sivani</td>
+                    <td>sivani@mail.com</td>
+                    <td>HR</td>
+                    <td>Manager</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Arjun</td>
+                    <td>arjun@mail.com</td>
+                    <td>Finance</td>
+                    <td>Analyst</td>
+                </tr>
+            </table>
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>
